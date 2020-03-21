@@ -20,9 +20,10 @@ https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environment-configuration
 eb create --cfg savedconfig
 
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environment-configuration-methods-before.html#configuration-options-before-savedconfig
-eb config save --cfg account-manager
+`eb config save --cfg account-manager`
+
 Upload the saved configuration to S3:
-eb config put account-manager
+`eb config put account-manager`
 
 DEV Workflow
 - commit to git
