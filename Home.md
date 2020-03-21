@@ -17,13 +17,15 @@ To setup a new AWS EB account
     - eb create --single
 
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environment-configuration-methods-during.html#configuration-options-during-ebcli    
-eb create --cfg savedconfig
-
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environment-configuration-methods-before.html#configuration-options-before-savedconfig
-`eb config save --cfg account-manager`
+https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb3-config.html
+
+`eb config save --cfg saved-config`
 
 Upload the saved configuration to S3:
-`eb config put account-manager`
+`eb config put saved-config`
+`eb config get saved-config`
+`eb create --cfg saved-config EnvironmentNameDev`
 
 DEV Workflow
 - commit to git
