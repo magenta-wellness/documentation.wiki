@@ -20,8 +20,7 @@ Sample WorkerRequest Json
 "action": "CREATE",
 "uuid": "UNIQUE_ID_026",
 	"payload" : {
-		"type": "BENEFIT_PROVIDER", 
-
+		"type": "BENEFIT_PROVIDER",
 		"number": "CLIENT-123-200301-200313-BCP-5988",
 		"entries":[
 			{"redemptionCode":"RMPT-0001-0006-08X3-2809-2017"},
@@ -39,5 +38,5 @@ Sample WorkerRequest Json
         "timezone_type": 3,
         "timezone": "UTC"
     }
-	}
+}
 }
