@@ -4,7 +4,8 @@
 - Doctrine
 - Enqueue
 - [enqueue/sqs](https://github.com/php-enqueue/sqs) Message Queue Amazon SQS Transport
-`**composer require enqueue/sqs**                             `
+### enqueue/sqs
+`composer require enqueue/sqs                             `
  `Using Amazon SQS in Enqueue                             `
   `* Configure **ENQUEUE_DSN=sqs:?key=aKey&secret=aSecret&region=aRegion**`
     `in your .env file.`
