@@ -2,6 +2,10 @@
 
 [Persistence API](Persistence-API)
 
+POSTGRESQL - PGSQL
+create user invoicing_env with encrypted password 'password';
+grant all privileges on database invoicing_env to invoicing_env ;
+
 MUST READ
 AWS EB CLI
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3.html
