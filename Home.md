@@ -28,7 +28,9 @@ https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb3-config.html
 
 Upload the saved configuration to S3:
 `eb config put saved-config`
+
 `eb config get saved-config`
+
 `eb create --cfg saved-config EnvironmentNameDev`
 
 DEV Workflow
