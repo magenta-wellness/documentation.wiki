@@ -21,6 +21,11 @@ https://aws.amazon.com/fr/premiumsupport/knowledge-center/elastic-beanstalk-pass
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/ebextensions.html
 https://forums.aws.amazon.com/thread.jspa?threadID=148067
 
+> option_settings:
+>   aws:elasticbeanstalk:container:php:phpini:
+>     document_root: /public
+>     composer_options: --no-dev
+
 becaure with special characters in env variable
 https://superuser.com/questions/429939/how-do-i-modify-an-environment-variable-with-special-characters
 
