@@ -54,6 +54,11 @@ Upload the saved configuration to S3:
 
 `eb create --cfg saved-config EnvironmentNameDev`
 
+## AWS RDS Postgresql
+https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.html#Appendix.PostgreSQL.CommonDBATasks.PostGIS
+
+
+
 DEV Workflow
 - commit to git
     - git add .; git commit -m "Comment"; git push;
