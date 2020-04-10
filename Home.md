@@ -10,6 +10,8 @@ MUST READ
 AWS EB CLI
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3.html
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb3-cli-git.html
+Update EB Enviroment Configs
+https://aws.amazon.com/fr/premiumsupport/knowledge-center/elastic-beanstalk-pass-variables/
 
 .ebextensions
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/ebextensions.html
