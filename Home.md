@@ -23,13 +23,13 @@ https://forums.aws.amazon.com/thread.jspa?threadID=148067
 
 composer req ... --no-dev
 
- option_settings:
+>  option_settings:
 
-   aws:elasticbeanstalk:container:php:phpini:
+>    aws:elasticbeanstalk:container:php:phpini:
 
-     document_root: /public
+>      document_root: /public
 
-     composer_options: --no-dev
+>      composer_options: --no-dev
 
 
 becaure with special characters in env variable
