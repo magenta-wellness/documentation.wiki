@@ -11,6 +11,9 @@ MUST READ
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3.html
 https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb3-cli-git.html
 
+** EB Store private keys **
+https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/https-storingprivatekeys.html
+
 **EB Security Group**
 https://aws.amazon.com/fr/premiumsupport/knowledge-center/security-group-elastic-beanstalk/
 
