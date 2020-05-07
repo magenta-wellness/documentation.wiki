@@ -60,7 +60,8 @@ Upload the saved configuration to S3:
 ## AWS RDS Postgresql
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.html#Appendix.PostgreSQL.CommonDBATasks.PostGIS
 
-
+## PHP Sessions
+https://nystudio107.com/blog/the-case-of-the-missing-php-session
 
 DEV Workflow
 - commit to git
