@@ -3,8 +3,25 @@
 [Persistence API](Persistence-API)
 
 POSTGRESQL - PGSQL
-> create user invoicing_env with encrypted password 'password';
-> grant all privileges on database invoicing_env to invoicing_env ;
+
+**Create a User with full permissions**
+```
+create user invoicing_env with encrypted password 'password';
+grant all privileges on database invoicing_env to invoicing_env;
+```
+
+**Create read-only Users**
+
+```
+create user db_user with encrypted password 'password';
+GRANT CONNECT ON DATABASE db_name TO db_user;
+-- This assumes you're actually connected to mydb..
+GRANT USAGE ON SCHEMA public TO db_user;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO db_user;
+ALTER DEFAULT PRIVILEGES IN SCHEMA public
+GRANT SELECT ON TABLES TO db_user;
+```
+
 
 MUST READ
 ## AWS EB CLI
