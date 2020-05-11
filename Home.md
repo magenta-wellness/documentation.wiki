@@ -74,6 +74,8 @@ Upload the saved configuration to S3:
 
 `eb create --cfg saved-config EnvironmentNameDev`
 
+https://stackoverflow.com/questions/2517190/how-do-i-force-git-to-use-lf-instead-of-crlf-under-windows
+
 ## AWS RDS Postgresql
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.html#Appendix.PostgreSQL.CommonDBATasks.PostGIS
 
