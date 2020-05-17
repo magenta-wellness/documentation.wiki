@@ -22,6 +22,8 @@ ALTER DEFAULT PRIVILEGES IN SCHEMA public
 GRANT SELECT ON TABLES TO db_user;
 ```
 
+Logging
+https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.logging.html
 
 MUST READ
 ## AWS EB CLI
