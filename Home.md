@@ -27,6 +27,7 @@ https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.logging.ht
 
 MUST READ
 ## AWS EB
+[AWS Elastic Beanstalk](AWS Elastic Beanstalk)
 ## AWS RDS Postgresql
 https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.html#Appendix.PostgreSQL.CommonDBATasks.PostGIS
 
