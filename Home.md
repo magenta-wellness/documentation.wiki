@@ -39,3 +39,14 @@ DEV Workflow
     - git add .; git commit -m "Comment"; git push;
 - deploy to AWS EB
     - eb deploy
+
+
+
+
+Example command below will forward tcp from port 3000 of the WSL 2 client to port 3000 of the host OS.
+netsh interface portproxy add v4tov4 listenport=3000 listenaddress=0.0.0.0 connectport=3000 connectaddress=172.18.28.x
+netsh interface portproxy add v4tov4 listenport=22 listenaddress=0.0.0.0 connectport=22 connectaddress=172.22.53.240
+Next allow incoming and outgoing ports on port 3000 in firewall.
+
+https://www.cpqlinux.com/could-not-load-host-key-etcsshssh_host_rsa_key-issue-freebsd-linux/
+
