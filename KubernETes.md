@@ -1,0 +1,1 @@
+https://github.com/bitnami/kube-prod-runtime/blob/master/docs/quickstart-eks.md#prerequisites
