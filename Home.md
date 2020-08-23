@@ -1,5 +1,12 @@
 [Status Codes](Response-Status-Codes)
 
+https://magenta-wellness.github.io/documentation/
+
+Required Skills
+. https://aws.amazon.com/blogs/opensource/continuous-delivery-spinnaker-amazon-eks/
+. https://www.atlassian.com/git/tutorials/making-a-pull-request
+
+
 [Persistence API](Persistence-API)
 
 POSTGRESQL - PGSQL
